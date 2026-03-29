@@ -31,7 +31,7 @@ export default function Home() {
         actionButton={hasProjects ? true : false}
         actionText={"+ New Project"}
         onActionClick={toggleCreate}
-        description="A folder groups together the items, decision drivers, and scoring rules for a specific initiative or problem space. It provides a focused context so prioritization is clear, consistent, and tailored to a single goal."
+        description="A folder groups together the items and scoring criteria for a specific initiative or problem space. It provides a focused context so prioritization is clear, consistent, and tailored to a single goal."
         icon={<FolderIcon height={32} width={32} />}
       />
       {/* Only Show DB Operation Buttons in Dev Mode */}

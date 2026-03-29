@@ -24,10 +24,10 @@ export default function DecisionCriteria() {
   return (
     <main className="space-y-6">
       <PageHeader
-        title="Decision Criteria"
+        title="Criteria"
         actionButton={hasProjects && hasDrivers ? true : false}
         actionText="+ New Criteria"
-        description="Decision Criteria are the factors used to evaluate and compare items within a project. Each criterion represents what matters most (such as impact, effort, or risk) and is typically weighted to reflect its relative importance in the final priority score."
+        description="Criteria are the factors used to evaluate and compare items within a project. Each criterion represents what matters most (such as impact, effort, or risk) and is typically weighted to reflect its relative importance in the final priority score."
         onActionClick={toggleCreate}
         icon={<ClipboardDocumentCheckIcon height={32} width={32} />}
       />

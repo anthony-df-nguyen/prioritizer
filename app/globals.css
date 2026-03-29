@@ -61,6 +61,13 @@ body {
   @apply text-red-500 text-xs
 }
 
+.ag-theme-alpine .ag-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fff;
+}
+
 /* Sliders */
 /* Track */
 .slider::-webkit-slider-runnable-track {

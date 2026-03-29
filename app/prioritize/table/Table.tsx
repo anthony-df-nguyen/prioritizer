@@ -12,6 +12,7 @@ const Table = () => {
   const rowData = items as ItemsWithScores[];
   const { drivers } = useDrivers();
   const { activeProjectId } = useProjects();
+  const pinnedBottomRowData = useMemo(() => [{ __type: "ADD_ROW" }], []);
   const columnDefs = useMemo(
     () =>
       buildItemCols(
@@ -32,13 +33,22 @@ const Table = () => {
   );
 
   return (
-    <div className="h-[70vh]">
-      <AgGridReact<ItemsWithScores>
-        rowData={rowData}
-        columnDefs={columnDefs}
-        columnMenu="new"
-        domLayout="normal"
-      />
+    <div
+      style={{
+        maxHeight: "70vh",
+        height: "70vh",
+        overflow: "auto",
+        position: "relative",
+      }}
+    >
+      <div style={{ height: "100%" }}>
+        <AgGridReact<ItemsWithScores>
+          rowData={rowData}
+          columnDefs={columnDefs}
+          columnMenu="new"
+          domLayout="normal"
+        />
+      </div>
     </div>
   );
 };

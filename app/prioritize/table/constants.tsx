@@ -14,6 +14,8 @@ export type DriverForGrid = {
   scoringScaleOptions?: ScoringScaleOptionForGrid[];
 };
 
+
+
 export function buildItemCols(
   drivers: DriverForGrid[],
   activeProjectId: string,
@@ -26,7 +28,7 @@ export function buildItemCols(
       sortable: true,
       cellDataType: "number",
       width: 120,
-      pinned: "right",
+      pinned: "right",      
     },
     {
       field: "name",

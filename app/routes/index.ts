@@ -5,8 +5,8 @@ interface AppRoute {
 
 const routes: AppRoute[] = [
   { path: "/folders", name: "My Folders" },
-  { path: "/prioritize", name: "Prioritize" },
-  { path: "/decision-criteria", name: "Dimensions" },  
+  { path: "/", name: "Prioritize" },
+  { path: "/decision-criteria", name: "Criteria" },
 ];
 
 export default routes;

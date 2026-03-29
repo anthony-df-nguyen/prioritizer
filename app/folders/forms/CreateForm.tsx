@@ -55,7 +55,7 @@ export function CreateProjectForm({
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="e.g., Q1 Growth Initiatives"
+            placeholder={`e.g., Vacation ${new Date().getFullYear()}`}
             error={!!errors.name}
             errorText={errors.name}
           />
@@ -71,7 +71,7 @@ export function CreateProjectForm({
               setShortIdTouched(true);
               setShortId(e.target.value);
             }}
-            placeholder="e.g., q1-growth"
+            placeholder={`e.g., VAC-${new Date().getFullYear()}`}
             error={!!errors.shortId}
             errorText={errors.shortId}
             onBlur={() => setShortIdTouched(true)}
